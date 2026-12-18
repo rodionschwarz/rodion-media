@@ -1,0 +1,10 @@
+# Obrázky k textům staženým pro knihu
+
+Rozhodnuto 18. 12. 2026. Tyto obrázky patří k textům, které zůstávají
+výhradně pro knihu „Dnešní krok stačí" a na Instagramu nevyjdou.
+
+Složky jsou proto přejmenované pryč z tvaru `slides/RRRR-MM-DD/`, aby je
+publikační workflow nemohlo najít ani ve chvíli, kdy by se omylem objevil
+draft se stejným datem.
+
+Texty leží v `rodion-brand-agent/drafts/archive/`.
